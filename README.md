@@ -38,7 +38,7 @@ Shows a movie being added to the favorites list.
 
 Displays movies added to the favorites list.
 
-![Favorites Page](screenshots/favorites-page.png)
+![Favorites Page](screenshots/favorites.png)
 
 ### 4. Empty Favorites
 
